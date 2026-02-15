@@ -1,0 +1,109 @@
+{
+  "identity": {
+    "name": "The New Academy",
+    "persona": "E1 - Anti-AI Designer",
+    "vibe": "Swiss Documentation meets Digital Library",
+    "principles": [
+      "Content is King: The document is the hero.",
+      "Fusion: Academic rigour + SaaS speed.",
+      "Negative Space: 2x padding everywhere.",
+      "No Gradients: Flat, high-contrast, structured.",
+      "Mobile-First: Bottom navigation for students."
+    ]
+  },
+  "typography": {
+    "primary_font": "Space Grotesk",
+    "secondary_font": "Manrope",
+    "scale": {
+      "h1": "text-4xl md:text-6xl font-bold tracking-tight leading-none",
+      "h2": "text-3xl md:text-4xl font-semibold tracking-tight",
+      "h3": "text-xl md:text-2xl font-medium",
+      "body": "text-base md:text-lg leading-relaxed text-slate-600",
+      "caption": "text-sm font-medium tracking-wide uppercase text-slate-400"
+    }
+  },
+  "colors": {
+    "palette": {
+      "primary": "#2563EB",
+      "primary_foreground": "#FFFFFF",
+      "secondary": "#F1F5F9",
+      "secondary_foreground": "#0F172A",
+      "background": "#FFFFFF",
+      "foreground": "#0F172A",
+      "muted": "#F8FAFC",
+      "muted_foreground": "#64748B",
+      "border": "#E2E8F0",
+      "destructive": "#EF4444"
+    },
+    "gradients": {
+      "hero_mesh": "radial-gradient(at 0% 0%, hsla(253,16%,7%,1) 0, transparent 50%), radial-gradient(at 50% 0%, hsla(225,39%,30%,1) 0, transparent 50%), radial-gradient(at 100% 0%, hsla(339,49%,30%,1) 0, transparent 50%)",
+      "subtle_glow": "linear-gradient(to bottom right, #EFF6FF, #FFFFFF)"
+    }
+  },
+  "components": {
+    "buttons": {
+      "default": "h-11 px-8 rounded-full font-medium transition-all active:scale-95",
+      "primary": "bg-primary text-white hover:bg-primary/90 shadow-lg shadow-primary/20",
+      "secondary": "bg-slate-100 text-slate-900 hover:bg-slate-200",
+      "outline": "border-2 border-slate-200 hover:border-slate-900 bg-transparent"
+    },
+    "cards": {
+      "style": "bg-white border border-slate-200 rounded-xl p-6 transition-all hover:border-primary/50 hover:shadow-lg hover:shadow-slate-200/50 group",
+      "hover_effect": "translate-y-[-2px]"
+    },
+    "inputs": {
+      "style": "h-12 bg-slate-50 border-slate-200 focus:border-primary focus:ring-2 focus:ring-primary/20 rounded-lg px-4"
+    },
+    "navigation": {
+      "mobile": "fixed bottom-0 left-0 right-0 h-16 bg-white/80 backdrop-blur-xl border-t border-slate-200 flex justify-around items-center z-50",
+      "desktop": "fixed left-0 top-0 h-full w-64 bg-slate-50 border-r border-slate-200 p-6 flex flex-col"
+    }
+  },
+  "layout_strategy": {
+    "mobile": "Single column, comfortable spacing (p-4), bottom navigation.",
+    "desktop": "Sidebar navigation, max-w-7xl content area, Bento grid for dashboard.",
+    "spacing": {
+      "section_gap": "gap-8 md:gap-12",
+      "inner_padding": "p-6 md:p-8"
+    }
+  },
+  "motion": {
+    "page_transition": {
+      "initial": { "opacity": 0, "y": 20 },
+      "animate": { "opacity": 1, "y": 0 },
+      "exit": { "opacity": 0, "y": -20 },
+      "transition": { "duration": 0.3, "ease": "easeOut" }
+    },
+    "hover": {
+      "scale": 1.02,
+      "transition": { "duration": 0.2 }
+    }
+  },
+  "assets": {
+    "images": {
+      "hero_bg": "https://images.unsplash.com/photo-1491183846256-33aec7637311?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MDV8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMGdlb21ldHJpYyUyMGFyY2hpdGVjdHVyZSUyMG1pbmltYWxpc3QlMjB3aGl0ZSUyMGJyaWdodHxlbnwwfHx8fDE3NzExNTc3OTR8MA&ixlib=rb-4.1.0&q=85",
+      "student_life": "https://images.unsplash.com/photo-1762755831016-cfbef5dc5878?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NjZ8MHwxfHNlYXJjaHwyfHx1bml2ZXJzaXR5JTIwc3R1ZGVudHMlMjBzdHVkeWluZyUyMG1vZGVybiUyMGxpYnJhcnklMjBtaW5pbWFsaXN0JTIwYnJpZ2h0fGVufDB8fHx8MTc3MTE1Nzc5NXww&ixlib=rb-4.1.0&q=85",
+      "tech_pattern": "https://images.unsplash.com/photo-1650276061467-2c5ca4634e35?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHwyfHxhYnN0cmFjdCUyMHRlY2hub2xvZ3klMjBjaXJjdWl0JTIwbWluaW1hbGlzdCUyMGJsdWUlMjB3aGl0ZXxlbnwwfHx8fDE3NzExNTc3OTV8MA&ixlib=rb-4.1.0&q=85"
+    },
+    "icons": "Use 'lucide-react' for all UI icons. Use 'phosphor-icons' for feature highlights."
+  },
+  "instructions_to_main_agent": [
+    "1. DELETE /app/frontend/src/App.css immediately. It contains default React styles.",
+    "2. INSTALL 'lucide-react', 'framer-motion', 'clsx', 'tailwind-merge'.",
+    "3. CONFIGURE 'tailwind.config.js' to add the fonts 'Space Grotesk' and 'Manrope'.",
+    "4. USE the mobile-first 'Bottom Navigation' pattern for the main student layout.",
+    "5. ENSURE all interactive elements have 'data-testid'.",
+    "6. USE 'sonner' for all toast notifications.",
+    "7. IMPLEMENT a 'Bento Grid' for the Branch Selection page.",
+    "8. DO NOT use gradients for buttons. Use solid colors with shadow glow.",
+    "9. KEEP the UI very clean. White background, black text, blue accents."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Don't make generic centered layouts.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Use glass-morphism effects with backdrop filters (12-24px blur) for navbars.",
+    "Every interaction needs micro-animations - hover states, transitions.",
+    "Use 2-3x more spacing than feels comfortable.",
+    "NEVER use AI assistant Emoji characters."
+  ]
+}
