@@ -272,7 +272,7 @@ class BTechAcademyAPITester:
             200
         )
         
-        # Test POST document with external link
+        # Test POST document with external link (using form data)
         test_doc_data = {
             "unit_id": unit_id,
             "title": f"Test External Link {datetime.now().strftime('%H%M%S')}",
@@ -284,7 +284,8 @@ class BTechAcademyAPITester:
             "POST", 
             "documents", 
             200, 
-            data=test_doc_data
+            data=test_doc_data,
+            files={}  # Empty files dict to use form data encoding
         )
         
         if success and 'id' in created_doc:
